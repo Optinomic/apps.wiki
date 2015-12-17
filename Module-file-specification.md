@@ -282,7 +282,7 @@ Inside the templates, the following strings will be replaced:
 Example:
 
 ```
-[calculation javascript my_calculation some_other_module]
+[calculation javascript my_calculation some_other_module some_other_module:some_calculation]
 
 function main(data) {
   // Something
@@ -298,7 +298,8 @@ For patient modules, the data passed to calculations are of the following form:
 {
   "patient": ENTITY,
   "survey_responses": [ENTITY],
-  "foreign_survey_responses": {"MODULE_IDENTIIFER": [ENTITY]}
+  "foreign_survey_responses": {"MODULE_IDENTIIFER": [ENTITY]},
+  "other_calculations": {"MODULE_IDENTIFIER:CALCULATION_IDENTIFIER": OBJECT}
 }
 ```
 
