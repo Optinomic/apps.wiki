@@ -93,7 +93,7 @@ Example:
 <div>Hello, world !</div>
 ```
 
-Templates are named (any characters but whitespaces) and contain markup that is sent to the browser when calling GET /modules/com.myorganisation.apps.example/view/hello_world (see API). The two numbers are, respectively, the width and the height of the box in which they are going to be rendered. The width must be an integer between 1 and 6 and the height any positive integer. If they are not present, the default values are 6 and 4.
+Templates are named (any characters but whitespaces) and contain markup that is sent to the browser when calling GET /modules/com.myorganisation.apps.example/view/hello_world (see API). The two numbers are, respectively, the width and the height of the box in which they are going to be rendered. The width must be an integer between 1 and 6 and the height any positive integer. If they are not present, the default values are 6 and 4. If the name of the template (```hello_world```) contains ```report_only``` like ```hello_world_report_only``` the template will not be displayed in the app-view. This is useful if you want to display the given templates only in "Reports".
 
 If a `<head>` tag is present, its contents is added to the appropriate place in the generated document.
 
