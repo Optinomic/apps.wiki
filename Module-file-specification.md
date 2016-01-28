@@ -242,7 +242,9 @@ survey = my_survey
  * `unplanned`: never;
  * `on_activation`: when the module is activated for a patient;
  * `on_deactivation`: when the module is deactivated for a patient;
- * `once`: on a specific date and time.
+ * `once`: on a specific date and time;
+ * `on_new_entry`: when a survey is filled;
+ * `every_x_entries`: every N survey responses filled.
 * `due_after` is the amount of time before the event is marked as due in seconds.
 * `overdue` specifies what to do when an event is due. Possible values are:
  * `ignore`: the event is aborted;
@@ -254,6 +256,7 @@ survey = my_survey
 * `time` specifies the time of the day at which the event needs to be generated. The format is `HH:MM`. For the type `once`, this value is the date and time when to generate the events and its format is 'YYYY-mm-dd HH:MM'.
 * `day` (for `weekday`) is the day number (1 for Monday - 7 for Sunday).
 * `days`(for `every_x_days` and `before_exit`) is an amount of days for, respectively, the interval between events and the time before the stay exit.
+* `entries` (for `every_x_entries`) is the amount of survey responses filled between two events.
 
 ## email (optional)
 
