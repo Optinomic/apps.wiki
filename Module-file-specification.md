@@ -310,7 +310,12 @@ For patient modules, the data passed to calculations are of the following form:
   "patient": ENTITY,
   "survey_responses": [ENTITY],
   "foreign_survey_responses": {"MODULE_IDENTIIFER": [ENTITY]},
-  "other_calculations": {"MODULE_IDENTIFIER:CALCULATION_IDENTIFIER": OBJECT}
+  "other_calculations": {"MODULE_IDENTIFIER:CALCULATION_IDENTIFIER": OBJECT},
+  "annotations": {
+    "module": OBJECT,
+    "patient": OBJECT,
+    "patient_module": OBJECT
+  }
 }
 ```
 
