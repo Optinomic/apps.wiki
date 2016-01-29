@@ -245,6 +245,8 @@ survey = my_survey
  * `once`: on a specific date and time;
  * `on_new_entry`: when a survey is filled;
  * `every_x_entries`: every N survey responses filled.
+ * `on_annotation`: every time an annotation for this module and a patient is changed;
+ * `every_x_annotations`: every X times an annotation is changed.
 * `due_after` is the amount of time before the event is marked as due in seconds.
 * `overdue` specifies what to do when an event is due. Possible values are:
  * `ignore`: the event is aborted;
@@ -257,6 +259,7 @@ survey = my_survey
 * `day` (for `weekday`) is the day number (1 for Monday - 7 for Sunday).
 * `days`(for `every_x_days` and `before_exit`) is an amount of days for, respectively, the interval between events and the time before the stay exit.
 * `entries` (for `every_x_entries`) is the amount of survey responses filled between two events.
+* `annotations` (for `every_x_annotations`) is the amount of changes to the annotation to trigger the event.
 
 ## email (optional)
 
