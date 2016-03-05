@@ -6,7 +6,7 @@ When displaying a view of a module, some basic JS and CSS are included with it. 
 * `helpers.getUserID()` returns the ID of the user currently logged in, some API endpoint uses this;
 * `helpers.getPatientID()` returns the patient ID for which this module is displayed;
 * `helpers.getAppName()` returns the human-readable name of the app;
-* `helpers.getAppID` returns the ID of the module to be used in the API;
+* `helpers.getAppID()` returns the ID of the module to be used in the API;
 * `helpers.getApiURL()` returns the base URL of the API;
 * `helpers.getStayID()` returns the ID of the stay assigned to this module if present;
 * `helpers.callAPI(method, path, query, body, callback)` calls the API with the specified values (`query` and `body` are objects, e.g. `{"count": 4}`) and the callback function takes the `XMLHttpRequest` object.
