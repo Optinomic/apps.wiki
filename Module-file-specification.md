@@ -125,7 +125,12 @@ PDF templates are named (any characters but whitespaces) and contain a Yate temp
   "calculations": {
     "some_calculation": OBJECT
   },
-  "patient": [OBJECT (same as the JSON returned by the API]
+  "patient": [OBJECT (same as the JSON returned by the API],
+  "annotations": {
+    "module": OBJECT, 
+    "patient": OBJECT,
+    "patient_module": OBJECT
+  }
 }
 ```
 
