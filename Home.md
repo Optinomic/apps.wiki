@@ -1,8 +1,12 @@
     
 ![image](http://www.ottiger.org/optinomic_logo/optinomic_logo_small.png)   
-Welcome to the **Optinomic-Apps** Documentation!
 
-* [[Module file specification]]
+
+### Optinomic-Apps |  Documentation
+* [Documentation](http://doc.optinomic.org/)
+* [Optinomic - App - Developers](http://doc.optinomic.org/V2/Developers/readme.html)
+
+
 
 
 
