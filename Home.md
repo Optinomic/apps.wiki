@@ -6,7 +6,8 @@
 * [Documentation](http://doc.optinomic.org/)
 * [Optinomic - App - Developers](http://doc.optinomic.org/V2/Developers/readme.html)
 
-
+### Graphics |  Documentation
+* [Z-Wert](https://github.com/Optinomic/apps/wiki/Z-Wert-Grafik-::-Genereller-Aufbau)
 
 
 
